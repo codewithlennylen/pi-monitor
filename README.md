@@ -12,13 +12,13 @@ docker compose up -d
 
 - If running for the first time, docker will first pull the images from the relevant repos, this might take some time.
 
-### Verification
+### Prometheus
 
-- Open http://<your-pi-ip>:9090/targets in your browser.
+- Open `http://<your-pi-ip>:9090/targets` in your browser.
 
 ### Unified Grafana Dashboard
 
-- Open http://<your-pi-ip>:3000
+- Open `http://<your-pi-ip>:3000` in your browser.
   - username: admin
   - password: changeme
 
