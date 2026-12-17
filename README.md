@@ -10,5 +10,22 @@ docker compose up -d
 
 ![alt text](assets/image.png)
 
-- If running for the first time, docker will first pull the images from the relevant repo, this might take some time
+- If running for the first time, docker will first pull the images from the relevant repos, this might take some time.
 
+### Verification
+
+- Open http://<your-pi-ip>:9090/targets in your browser.
+
+### Unified Grafana Dashboard
+
+- Open http://<your-pi-ip>:3000
+  - username: admin
+  - password: changeme
+
+
+## Troubleshooting
+
+**speedtest-exporter is unhealthy**
+![alt text](image.png)
+
+- ... 
