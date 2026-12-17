@@ -1,7 +1,8 @@
 # pi-monitor
 It started with a basic script to monitor my network speeds to use as evidence against an unreliable ISP
 
-<img width="1535" height="986" alt="image" src="https://github.com/user-attachments/assets/78aff4c7-0b66-49e2-94fb-4180517dcf94" />
+<img width="1547" height="983" alt="image" src="https://github.com/user-attachments/assets/7ae321f9-de3f-4934-a7b0-ea7ca97c7882" />
+
 
 
 
