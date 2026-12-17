@@ -1,7 +1,8 @@
 # pi-monitor
 It started with a basic script to monitor my network speeds to use as evidence against an unreliable ISP
 
-<img width="1541" height="899" alt="image" src="https://github.com/user-attachments/assets/aabdb2c5-d4a8-4c8c-a534-4da379835e01" />
+<img width="1535" height="986" alt="image" src="https://github.com/user-attachments/assets/78aff4c7-0b66-49e2-94fb-4180517dcf94" />
+
 
 
 
@@ -18,6 +19,9 @@ docker compose up -d
 ### Prometheus
 
 - Open `http://<your-pi-ip>:9090/targets` in your browser.
+
+<img width="1865" height="560" alt="image" src="https://github.com/user-attachments/assets/1db6e9de-2305-41a1-b44d-4ee07f7292d3" />
+
 
 ### Unified Grafana Dashboard
 
